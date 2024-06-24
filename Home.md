@@ -1,1 +1,1 @@
-nomads unit database: http://www.fa-ladder.com/nomads/db/
+[nomads unit database](https://faforever.github.io/spooky-db/#/)
